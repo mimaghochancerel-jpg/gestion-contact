@@ -1,14 +1,15 @@
-\# Gestion de Contacts
+# Gestion de Contacts
 
 Application de gestion de contacts personnels.
 
 
 
-\## Fonctionnalités
+## Fonctionnalités
 
-\- Ajouter un contact
+- Ajouter un contact
 
-\- Rechercher un contact
+- Rechercher un contact
 
-\- Supprimer un contact
+- Supprimer un contact
 
+- Modifier un contact
